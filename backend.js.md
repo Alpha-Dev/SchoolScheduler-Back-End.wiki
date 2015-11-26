@@ -19,3 +19,7 @@ Updates the calendar by rewriting the entire file (should use patching)
 
 **FileID** - file ID for the calendar
 
+
+## checkAuth()
+
+Asks the user for authorization to manipulate their Google Drive and files. No params, should be called on a button press by UI,.
