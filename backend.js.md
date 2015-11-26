@@ -26,4 +26,4 @@ Asks the user for authorization to manipulate their Google Drive and files. No p
 
 ## insertCalender(value)
 
-Creates a brand new calendar calendar with a specified value/template. Calls OnCalRecieve (which should have been defined first in init()) when the calendar is created, passing the UI the fileID.
+Creates a brand new calendar with a specified value/template. Calls OnCalRecieve (which should have been defined first in init()) when the calendar is created, passing the UI the fileID.
