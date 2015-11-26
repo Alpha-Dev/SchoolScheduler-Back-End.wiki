@@ -1,9 +1,11 @@
 # Functions
 
-Brief description of functions in backend.js of importance to UI developers
+Brief description of functions in backend.js of importance to UI developers. I also need to fix the spelling of calendar.
 
 
 ## init(NewCalCall, OnCalRecieve)
+
+Being reworked.
 
 Initializes and connects backend.js and the UI together. CALL THIS FIRST!
 
