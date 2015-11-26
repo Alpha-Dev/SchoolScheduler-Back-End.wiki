@@ -13,7 +13,7 @@ Initializes and connects backend.js and the UI together. CALL THIS FIRST!
 
 **OnCalRecieve** - called when a calendar is retrieved (old or new) indicates that backend.js has finished running and is waiting for the UI to begin manipulating the calendar. Passes the FileID for the calendar. FileID will be needed for other functions.
 
-## updateCalender(value, FileID)
+## updateCalendar(value, FileID)
 
 Updates the calendar by rewriting the entire file (should use patching)
 
@@ -26,6 +26,6 @@ Updates the calendar by rewriting the entire file (should use patching)
 
 Asks the user for authorization to manipulate their Google Drive and files. No params, should be called on a button press by UI.
 
-## insertCalender(value)
+## insertCalendar(value)
 
 Creates a brand new calendar with a specified value/template. Calls OnCalRecieve (which should have been defined first in init()) when the calendar is created, passing the UI the fileID.
