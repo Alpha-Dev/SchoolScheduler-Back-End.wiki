@@ -5,6 +5,17 @@ Brief description of functions in backend.js of importance to UI developers
 
 ## init(NewCalCall, OnCalRecieve)
 
-**NewCalCall** - called when a new calendar is needed (aka user does not have a pre-existing calendar). Tells UI to display a popup/message
+Initializes and connects backend.js and the UI together. CALL THIS FIRST!
 
-**OnCalRecieve** - called when a calendar is retrieved (old or new) indicates that backend.js has finished running and is waiting for the UI to begin manipulating the calendar 
+**NewCalCall** - called when a new calendar is needed (aka user does not have a pre-existing calendar). Tells UI to display a popup/message and waits for the UI to call a function in backend.js
+
+**OnCalRecieve** - called when a calendar is retrieved (old or new) indicates that backend.js has finished running and is waiting for the UI to begin manipulating the calendar. Passes the FileID for the calendar. FileID will be needed for other functions.
+
+## updateCalender(value, FileID)
+
+Updates the calendar by rewriting the entire file (should use patching)
+
+**value** - new calendar json value. Must be the complete file with new additions appended onto the original
+
+**FileID** - file ID for the calendar
+
