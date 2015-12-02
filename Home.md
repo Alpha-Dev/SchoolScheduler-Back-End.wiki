@@ -5,4 +5,4 @@ backend.js - interfaces with the Google Drive REST API (planned interfacing with
 
 UI.js - script for the UI to utilize backend.js with any webpage
 
-debug.js - functions to only debug and test your scripts
+debug.js - functions designed to only debug and test your scripts, not really for designed for actual use
